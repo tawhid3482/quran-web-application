@@ -1,0 +1,14 @@
+{
+  "name": "max-code-quran-app",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "data:fetch": "node scripts/fetch-quran-data.mjs",
+    "dev:backend": "cmd /c npm --workspace backend run dev",
+    "dev:frontend": "cmd /c npm --workspace frontend run dev",
+    "build": "cmd /c npm run data:fetch && cmd /c npm --workspace backend run build && cmd /c npm --workspace frontend run build"
+  }
+}
